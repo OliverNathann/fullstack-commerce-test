@@ -1,0 +1,4 @@
+node_modules/
+frontend-shop/node_modules/
+backend-catalog/node_modules/
+.env
